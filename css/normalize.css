@@ -1,0 +1,75 @@
+/* === Modern CSS Reset (Clean, No Warnings) === */
+
+/* 1. Remove default margin */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Improve text rendering */
+html {
+  line-height: 1.5;
+  -moz-tab-size: 4;
+  tab-size: 4;
+  font-family: sans-serif;
+}
+
+/* 3. Allow percentage-based heights */
+html, body {
+  height: 100%;
+}
+
+/* 4. Remove default body margin */
+body {
+  margin: 0;
+}
+
+/* 5. Smooth images */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 6. Inherit fonts in form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 7. Remove animations/transitions for people preferring reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 8. Make buttons clickable */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* 9. Remove list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* 10. Images without border around links */
+img {
+  border: 0;
+}
+
+/* 11. Make headings look consistent */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}
+
+/* 12. Links without decoration */
+a {
+  text-decoration: none;
+  color: inherit;
+}
